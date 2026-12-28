@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "aurora_fog",
+  "version": "1.0.0",
+  "name": "Aurora Fog",
+  "description": "Custom fog mod for Minecraft Fabric",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "fog.FogMod"
+    ]
+  },
+  "mixins": [
+    "aurora-fog.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
